@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24 20:54:56 UTC+8",
-  "generated_at_utc": "2026-12-24 12:54:56 UTC",
+  "generated_at": "2026-12-25 06:18:01 UTC+8",
+  "generated_at_utc": "2026-12-24 22:18:01 UTC",
   "total": 20000,
   "unique_ips": 20000,
   "ports": {
-    "2083": 3379,
-    "2053": 3375,
-    "2087": 3341,
-    "8443": 3337,
-    "443": 3323,
-    "2096": 3245
+    "2087": 3408,
+    "443": 3350,
+    "2096": 3340,
+    "8443": 3323,
+    "2053": 3298,
+    "2083": 3281
   },
   "probe": {
     "mode": "tcp",
@@ -23,7 +23,7 @@
     "recheck": false,
     "carried": 0,
     "recheck_dropped": 0,
-    "newly_probed": 44556,
+    "newly_probed": 44445,
     "state_file": null,
     "loop": 1
   }
